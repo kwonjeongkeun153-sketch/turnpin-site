@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TURNPIN (턴핀) — 돌린 만큼 집중하는 미니멀 앱 잠금 타이머</title>
+  <meta name="description" content="다이얼을 돌려 집중 시간을 정하고 방해되는 앱을 잠그는 무료 Android 집중 앱, TURNPIN(턴핀). 필요할 때 지금 열려는 앱 하나만 1회 5분 휴식하고 자동 재잠금. 로그인·광고·결제·데이터 수집 없음.">
+  <meta name="keywords" content="TURNPIN, 턴핀, 집중 앱, 앱 잠금, 공부 타이머, 디지털 디톡스, 스마트폰 차단, 뽀모도로 타이머, 안드로이드 앱 차단, 무료 집중 타이머">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#EEEBE8">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://turnpin.app/">
+  <link rel="alternate" hreflang="ko" href="https://turnpin.app/">
+  <link rel="alternate" hreflang="x-default" href="https://turnpin.app/">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+
+  <!-- Open Graph / KakaoTalk / Slack -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:site_name" content="TURNPIN (턴핀)">
+  <meta property="og:title" content="TURNPIN (턴핀) — 돌린 만큼 집중.">
+  <meta property="og:description" content="다이얼을 돌려 정한 시간 동안 앱을 잠그고, 꼭 필요할 땐 지금 열려는 앱 하나만 5분 휴식 후 자동 재잠금. 무료 · 무광고 · 무로그인 온디바이스 집중 앱.">
+  <meta property="og:url" content="https://turnpin.app/">
+  <meta property="og:image" content="https://turnpin.app/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="TURNPIN 턴핀 — 돌린 만큼 집중. 미니멀 다이얼 앱 잠금 타이머 화면">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TURNPIN (턴핀) — 돌린 만큼 집중.">
+  <meta name="twitter:description" content="필요할 때 지금 열려는 앱 하나만 1회 5분 휴식 허용, 나머지는 그대로 잠금. 무료 · 무광고 · 온디바이스 Android 집중 앱.">
+  <meta name="twitter:image" content="https://turnpin.app/assets/og-image.png">
+  <meta name="twitter:image:alt" content="TURNPIN 턴핀 다이얼 타이머와 로고">
+
+  <!-- Structured Data: SoftwareApplication + Organization + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://turnpin.app/#website",
+        "url": "https://turnpin.app/",
+        "name": "TURNPIN (턴핀)",
+        "alternateName": ["턴핀", "턴핀 집중 앱", "TURNPIN Focus App"],
+        "inLanguage": "ko-KR",
+        "description": "돌린 만큼 집중하는 미니멀 Android 앱 잠금 타이머 공식 웹사이트"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://turnpin.app/#app",
+        "name": "TURNPIN (턴핀)",
+        "alternateName": "턴핀 앱 잠금 집중 타이머",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Android 13 이상",
+        "softwareVersion": "0.6.0-beta02",
+        "description": "사용자가 고른 앱을 1분~12시간 동안 잠그고, 꼭 필요한 경우 지금 열려는 앱 하나만 세션당 1회 5분간 허용한 뒤 자동으로 다시 잠그는 무료 Android 집중 앱입니다. 계정, 광고, 결제, 외부 데이터 전송이 없습니다.",
+        "url": "https://turnpin.app/",
+        "image": "https://turnpin.app/assets/og-image.png",
+        "inLanguage": "ko",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "featureList": [
+          "1분 단위 회전 다이얼 및 숫자 직접 입력 (1~720분)",
+          "세션당 1회, 지금 열려는 앱 하나만 5분 휴식 허용",
+          "5분 종료 후 자동 재잠금 및 전체 종료 시각 유지",
+          "소셜·동영상·게임 등 앱 카테고리 자동 분류 및 일괄 선택",
+          "로그인·결제·광고·외부 서버 전송 없는 완전 무료 온디바이스 작동"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://turnpin.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "TURNPIN(턴핀)은 다른 앱 잠금 타이머와 무엇이 다른가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "집중 세션 도중 급하게 확인해야 할 앱이 생겨도 전체 집중을 포기하지 않도록, 남은 시간이 5분을 넘을 때 지금 열려는 앱 하나만 세션당 1회 5분간 열 수 있게 설계했습니다. 나머지 선택 앱은 계속 잠기고 원래 종료 시각도 바뀌지 않으며, 5분이 지나면 자동으로 다시 잠깁니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "정말 무료인가요? 계정이나 결제가 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "설치, 앱 잠금, 5분 휴식, 전체 종료 기능 모두 무료이며 로그인·광고·인앱 결제·보증금 기능이 없습니다. 모든 기록과 설정은 사용자 기기 안에만 저장됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "접근성 권한은 어떤 정보만 확인하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "집중 시간 동안 사용자가 직접 선택한 앱이 실행됐는지 확인하기 위해 실행된 앱의 패키지 이름만 읽습니다. 화면 내용, 입력한 글자, 비밀번호 등 개인정보는 수집하거나 외부로 전송하지 않습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "어떤 기기에서 사용할 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Android 13 이상을 대상으로 현재 베타 테스트 및 Google Play 출시를 준비하고 있습니다. iOS 버전은 Apple Screen Time API 제약에 대한 기술 검증 단계입니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-top: #F2EFEA;
+      --bg-bottom: #E5E2DF;
+      --surface: #F7F5F2;
+      --ink: #181716;
+      --ink-soft: #57524C;
+      --line: rgba(24, 23, 22, 0.12);
+      --accent: #E65319;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; display: block; }
+    nav a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 20px;
+    }
+    nav a:hover { color: var(--ink); }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+      padding: 36px 0 64px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      letter-spacing: 0.04em;
+      margin-bottom: 16px;
+    }
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    h1 {
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.15;
+      letter-spacing: -0.03em;
+      margin: 0 0 18px;
+      font-weight: 800;
+    }
+    .lead {
+      font-size: 17px;
+      color: var(--ink-soft);
+      margin: 0 0 28px;
+      word-break: keep-all;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-primary {
+      background: var(--ink);
+      color: #F7F5F2;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    .status-note {
+      font-size: 13px;
+      color: var(--ink-soft);
+      margin-top: 14px;
+    }
+    .hero-visual {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 16px;
+      box-shadow: 0 20px 50px rgba(24, 23, 22, 0.08);
+    }
+    .hero-visual img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 18px;
+    }
+    section {
+      padding: 52px 0;
+      border-top: 1px solid var(--line);
+    }
+    h2 {
+      font-size: 26px;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      font-weight: 800;
+    }
+    .sec-sub {
+      color: var(--ink-soft);
+      margin: 0 0 28px;
+      font-size: 15px;
+      word-break: keep-all;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.55);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 22px;
+    }
+    .card h3 {
+      font-size: 17px;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 0;
+      word-break: keep-all;
+    }
+    .num {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-item h3 {
+      font-size: 16px;
+      margin: 0 0 6px;
+      font-weight: 700;
+    }
+    .faq-item p {
+      font-size: 14px;
+      color: var(--ink-soft);
+      margin: 0;
+      word-break: keep-all;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 32px 0 48px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 13px;
+      color: var(--ink-soft);
+    }
+    footer a { color: var(--ink); text-decoration: none; margin-left: 16px; }
+    footer a:first-child { margin-left: 0; }
+    @media (max-width: 780px) {
+      .hero { grid-template-columns: 1fr; padding-top: 20px; }
+      .grid, .principles { grid-template-columns: 1fr; }
+      nav a { margin-left: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">
+        <img src="/assets/symbol.svg" alt="TURNPIN 로고">
+        <span>TURNPIN</span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="#features">기능</a>
+        <a href="#privacy">개인정보</a>
+        <a href="#faq">FAQ</a>
+        <a href="/privacy.html">처리방침</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" style="border-top: none;">
+        <div>
+          <div class="eyebrow"><span class="dot"></span>무료 Android 집중 · 앱 잠금 앱</div>
+          <h1>돌린 만큼 집중.</h1>
+          <p class="lead">
+            방해되는 앱을 정해 둔 시간 동안 잠그고, 꼭 필요할 땐 <strong>지금 열려는 앱 하나만 5분</strong> 잠깐 쓸 수 있게 설계했습니다. 전체를 포기하지 않고 다시 집중으로 돌아오세요.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#features">핵심 기능 살펴보기</a>
+            <a class="btn btn-secondary" href="/privacy.html">개인정보처리방침</a>
+          </div>
+          <p class="status-note">Android 13+ 베타 테스트 · Google Play 출시 준비 중 (iOS 기술 검증 중)</p>
+        </div>
+        <div class="hero-visual">
+          <img src="/assets/og-image.png" width="1200" height="630" alt="TURNPIN 턴핀 앱 아이콘과 30분 다이얼 집중 화면">
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>단순하지만 버티게 만드는 구조</h2>
+        <p class="sec-sub">한 번의 예외 때문에 집중 세션 전체를 무너뜨리지 않도록 규칙을 최소한으로 다듬었습니다.</p>
+        <div class="grid">
+          <article class="card">
+            <span class="num">01 · DIAL</span>
+            <h3>1분 단위 회전 다이얼</h3>
+            <p>1분부터 최대 12시간(720분)까지 손끝으로 돌려 설정하거나 숫자를 눌러 바로 입력합니다. 시작하면 다이얼이 360ms 만에 시곗바늘 화면으로 바뀝니다.</p>
+          </article>
+          <article class="card">
+            <span class="num">02 · 5-MIN BREAK</span>
+            <h3>앱 하나만 1회 5분 휴식</h3>
+            <p>남은 시간이 5분을 넘을 때 세션당 한 번만, 지금 열려는 앱 하나에 5분을 허용합니다. 나머지 앱은 계속 잠기고 종료 시각도 유지됩니다.</p>
+          </article>
+          <article class="card">
+            <span class="num">03 · AUTO RELOCK</span>
+            <h3>자동 재잠금 &amp; 카테고리 정리</h3>
+            <p>5분이 끝나면 자동으로 다시 잠깁니다. 소셜·동영상·게임 등 앱을 자동으로 분류해 한 번에 고르고 해제할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2>기기 안에서만, 흔적 없이</h2>
+        <p class="sec-sub">TURNPIN은 로그인, 광고, 결제, 외부 서버 전송 없이 동작하는 무료 온디바이스 집중 앱입니다.</p>
+        <div class="principles">
+          <article class="card">
+            <h3>화면 내용은 절대 읽지 않습니다</h3>
+            <p>접근성 서비스는 집중 중 실행된 앱의 <strong>패키지 이름만</strong> 확인합니다. 화면 내용, 입력한 텍스트, 비밀번호, 알림 메시지는 읽거나 저장하지 않습니다.</p>
+          </article>
+          <article class="card">
+            <h3>모든 기록은 내 기기에만 저장됩니다</h3>
+            <p>잠글 앱 목록과 최근 집중 기록은 휴대폰 내부에만 보관되며 개발자나 제3자에게 전송되지 않습니다. 앱 내 설정에서 언제든 삭제할 수 있습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>자주 묻는 질문</h2>
+        <p class="sec-sub">TURNPIN(턴핀) 집중 앱의 작동 방식과 권한에 대해 자주 묻는 내용입니다.</p>
+        <div class="faq-item">
+          <h3>TURNPIN(턴핀)은 다른 앱 잠금 타이머와 무엇이 다른가요?</h3>
+          <p>집중 도중 급하게 확인해야 할 앱이 생겨도 세션 전체를 깨지 않도록, 남은 시간이 5분을 넘을 때 지금 열려는 앱 하나만 세션당 1회 5분간 허용합니다. 나머지 잠긴 앱과 원래 종료 시각은 그대로 유지되며 5분 뒤 자동으로 다시 잠깁니다.</p>
+        </div>
+        <div class="faq-item">
+          <h3>정말 무료인가요? 계정이나 결제가 필요한가요?</h3>
+          <p>설치와 앱 잠금, 5분 휴식, 전체 종료까지 모두 무료입니다. 로그인, 광고, 인앱 결제, 보증금 기능은 없습니다.</p>
+        </div>
+        <div class="faq-item">
+          <h3>접근성 권한은 왜 필요한가요?</h3>
+          <p>집중 시간 동안 사용자가 직접 선택한 앱이 열렸는지 감지하고 제한 화면을 띄우기 위해 사용합니다. 권한은 기기 설정에서 언제든 철회할 수 있으며 철회 시 잠금은 즉시 해제됩니다.</p>
+        </div>
+        <div class="faq-item">
+          <h3>어떤 기기에서 쓸 수 있나요?</h3>
+          <p>Android 13 이상을 대상으로 베타 테스트와 Google Play 출시를 준비하고 있습니다. iOS는 Apple Screen Time API 제약에 대한 기술 검증 단계입니다.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2026 TURNPIN (턴핀). 돌린 만큼 집중.</div>
+      <div>
+        <a href="/privacy.html">개인정보처리방침</a>
+        <a href="mailto:support@turnpin.app">문의</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

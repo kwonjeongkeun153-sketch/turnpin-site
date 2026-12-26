@@ -1,0 +1,22 @@
+{
+  "name": "TURNPIN (턴핀)",
+  "short_name": "TURNPIN",
+  "description": "돌린 만큼 집중하는 미니멀 무료 Android 앱 잠금 타이머",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#EEEBE8",
+  "theme_color": "#EEEBE8",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

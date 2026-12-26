@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보처리방침 — TURNPIN (턴핀)</title>
+  <meta name="description" content="TURNPIN(턴핀) Android 집중 앱 개인정보처리방침. 로그인·광고·결제·외부 전송 없이 기기 안에서만 작동하며, 접근성 서비스는 실행된 앱의 패키지 이름만 확인합니다.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#EEEBE8">
+  <link rel="canonical" href="https://turnpin.app/privacy.html">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <style>
+    :root {
+      --bg: #EEEBE8;
+      --surface: #F7F5F2;
+      --ink: #181716;
+      --ink-soft: #57524C;
+      --line: rgba(24, 23, 22, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; letter-spacing: 0.14em; }
+    .brand img { width: 24px; height: 24px; }
+    .back { font-size: 14px; color: var(--ink-soft); text-decoration: none; }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 32px;
+    }
+    h1 { font-size: 26px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .meta { font-size: 13px; color: var(--ink-soft); margin: 0 0 24px; }
+    h2 { font-size: 17px; margin: 26px 0 8px; }
+    p { font-size: 15px; color: #2D2A27; margin: 0 0 10px; word-break: keep-all; }
+    footer { margin-top: 24px; font-size: 13px; color: var(--ink-soft); text-align: center; }
+    footer a { color: var(--ink); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/">
+        <img src="/assets/symbol.svg" alt="TURNPIN 로고">
+        <span>TURNPIN</span>
+      </a>
+      <a class="back" href="/">← 홈으로</a>
+    </header>
+
+    <article>
+      <h1>개인정보처리방침</h1>
+      <p class="meta">대상 앱: TURNPIN (턴핀, 패키지 ID: <code>dev.hold.focus</code>) · 시행일: 2026-12-26 (초판: 2026-12-25)</p>
+      <p>TURNPIN(이하 "앱", 내부 개발명 HOLD)은 사용자의 개인정보를 수집하지 않습니다.</p>
+
+      <h2>1. 수집하는 정보</h2>
+      <p>없습니다. 앱은 계정, 로그인, 광고, 결제, 원격 분석 도구를 사용하지 않으며 어떠한 개인정보나 사용 기록도 외부 서버로 전송하지 않습니다.</p>
+
+      <h2>2. 기기 안에 저장되는 정보</h2>
+      <p>집중 시간 동안 제한할 앱 목록, 타이머 설정, 집중 세션 기록은 사용자의 기기 내부에만 저장되며 개발자나 제3자에게 전송되지 않습니다. 앱 내 설정에서 언제든 삭제할 수 있으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+
+      <h2>3. 접근성 서비스(AccessibilityService) 사용</h2>
+      <p>앱은 집중 세션 동안 사용자가 직접 선택한 앱이 실행됐는지 확인하고 제한 화면을 표시하기 위해 Android 접근성 서비스를 사용합니다. 앱이 확인하는 것은 <strong>실행된 앱의 패키지 이름뿐</strong>이며(<code>canRetrieveWindowContent=false</code>, <code>isAccessibilityTool=false</code>), 화면 내용, 입력 내용, 비밀번호 등 어떠한 개인정보도 수집·저장·전송하지 않습니다. 접근성 권한은 기기 설정에서 언제든 철회할 수 있으며 철회 시 잠금은 즉시 해제됩니다.</p>
+
+      <h2>4. 포그라운드 서비스(Foreground Service) 사용</h2>
+      <p>집중 세션의 남은 시간 알림 표시 및 5분 휴식 만료 시 자동 재잠금 타이머 유지를 위해 포그라운드 서비스를 사용합니다. 세션이 끝나거나 사용자가 종료하면 즉시 중단됩니다.</p>
+
+      <h2>5. 제3자 제공 및 공유</h2>
+      <p>없습니다. 수집하는 개인정보 자체가 없으므로 제3자에게 제공하거나 공유하는 정보도 없습니다.</p>
+
+      <h2>6. 개인정보처리방침 변경 및 문의</h2>
+      <p>앱의 기능이나 법령 변경에 따라 본 방침이 수정될 경우 본 페이지에서 시행일과 함께 안내합니다.</p>
+      <p>문의: <a href="mailto:support@turnpin.app">support@turnpin.app</a></p>
+    </article>
+
+    <footer>
+      <a href="/">TURNPIN (턴핀) 공식 홈</a>
+    </footer>
+  </div>
+</body>
+</html>
